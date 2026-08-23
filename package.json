@@ -1,0 +1,12 @@
+{
+  "name": "snake-online",
+  "version": "1.0.0",
+  "description": "贪吃蛇网页版联机服务器（排行榜/交流群/私信互通）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
